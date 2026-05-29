@@ -222,39 +222,6 @@ The report summarizes:
 
 ---
 
-## Installation
-
-Clone the repository and install dependencies:
-
-```bash
-git clone <your-repository-url>
-cd Credit_Risk_Default
-pip install -r requirements.txt
-```
-
----
-
-## How to Run
-
-Place the Kaggle dataset CSV at:
-
-```text
-data/credit_risk_dataset.csv
-```
-
-Run the full project:
-
-```bash
-python main.py
-```
-
-Run tests:
-
-```bash
-pytest
-```
-
----
 
 ## Project Structure
 
