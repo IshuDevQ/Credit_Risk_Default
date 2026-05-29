@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local dataset
+data/credit_risk_dataset.csv
+
+# Generated CSV reports
+reports/*.csv
+
+# Keep Markdown reports
+!reports/*.md
+
+# Keep generated plot images for README visuals
+!reports/plots/
+!reports/plots/*.png
